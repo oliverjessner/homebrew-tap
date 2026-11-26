@@ -1,14 +1,15 @@
 class Fetchary < Formula
   desc "Stateless semantic web extraction for Node.js"
   homepage "https://github.com/oliverjessner/fetchary"
-  url "https://registry.npmjs.org/fetchary/-/fetchary-2.2.0.tgz"
-  sha256 "98249bf50c1d1f203f99aefd36d6cc83d4e6a1d8c5e198d47b2c53e8bafeb2e0"
+  url "https://registry.npmjs.org/fetchary/-/fetchary-2.2.1.tgz"
+  sha256 "9ec253a4c20788bc16f9ddd9452dc734c26eda90bc6307516ac2f65b13e37813"
   license "MIT"
 
   depends_on "node"
 
   def install
     system "npm", "install", *std_npm_args
+    system "node", libexec/"lib/node_modules/fetchary/cli/index.js", "browser", "install", "--no-history"
     bin.install_symlink libexec/"bin/fetchary"
   end
 
