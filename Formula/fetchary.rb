@@ -8,7 +8,10 @@ class Fetchary < Formula
   depends_on "node"
 
   def install
-    system "npm", "install", *std_npm_args
+    system "npm", "install", *std_npm_args,
+           "--min-release-age-exclude=@oliverj/parse-phone-number",
+           "--min-release-age-exclude=@puppeteer/browsers",
+           "--min-release-age-exclude=puppeteer-core"
     system "node", libexec/"lib/node_modules/fetchary/cli/index.js", "browser", "install", "--no-history"
     bin.install_symlink libexec/"bin/fetchary"
   end
