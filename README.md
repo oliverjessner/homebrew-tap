@@ -18,6 +18,7 @@ brew tap oliverjessner/tap
 | `pinefetch` | Cask | Local-first yt-dlp desktop client | `brew install --cask oliverjessner/tap/pinefetch` |
 | `no-bullshit-rss` | Cask | Local-first RSS reader with clustered digests | `brew install --cask oliverjessner/tap/no-bullshit-rss` |
 | `pitchary` | Cask | A lightweight CRM for services, clients and deals. | `brew install --cask oliverjessner/tap/pitchary` |
+| `cloutdock` | Cask | Social audience counts in your menu bar | `brew install --cask oliverjessner/tap/cloutdock` |
 
 After tapping the repository, packages can also be installed with short names:
 
@@ -32,6 +33,7 @@ brew install --cask bulkpixel
 brew install --cask pinefetch
 brew install --cask no-bullshit-rss
 brew install --cask pitchary
+brew install --cask cloutdock
 ```
 
 ## BulkPixel Cask
@@ -72,3 +74,13 @@ Requires macOS 13 (Ventura) or newer on Apple Silicon. Homebrew installs the des
 brew install --cask oliverjessner/tap/no-bullshit-rss
 no-bullshit-rss --help
 ```
+
+## CloutDock Cask
+
+Requires macOS 14 (Sonoma) or newer on Apple Silicon. Installs `CloutDock.app` with its bundled runtime; no separate Node.js installation is required.
+
+```sh
+brew install --cask oliverjessner/tap/cloutdock
+```
+
+Uninstalling preserves local accounts, measurements and sessions. The optional `brew uninstall --zap --cask cloutdock` also removes this app's local data and preferences.
