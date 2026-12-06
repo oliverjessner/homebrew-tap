@@ -1,9 +1,9 @@
 class Fetchary < Formula
   desc "Stateless semantic web extraction for Node.js"
   homepage "https://github.com/oliverjessner/fetchary"
-  url "https://registry.npmjs.org/fetchary/-/fetchary-3.0.3.tgz?fetchary-publish=8e063842-7696-41da-99bc-263e836e9a0a-1"
-  version "3.0.3"
-  sha256 "786a5dc0107c45d4f51dda124ecc89261f443c3a4e7f4a791fef8041a24e4083"
+  url "https://registry.npmjs.org/fetchary/-/fetchary-3.1.0.tgz?fetchary-publish=f780a2dc-81d5-4c71-b5da-d7157e4df79d-1"
+  version "3.1.0"
+  sha256 "2cdebec23e1b5b31d49cd6c7f30588598d2e40acb5a644292be20afcc6e958a3"
   license "MIT"
 
   depends_on "node"
