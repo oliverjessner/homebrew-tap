@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "cloutdock" do
-  version "0.3.0"
-  sha256 "796c8eb26d8b0fba319bab5b1956832519e63dcc4c8e24513d9d75356fdf33f8"
+  version "0.3.1"
+  sha256 "3c2390ae477aa7dc9f2831b4bc7d77ad4557c502d6e143929cb914ff1604ecd5"
 
   url "https://github.com/oliverjessner/CloutDock/releases/download/v#{version}/CloutDock-#{version}-arm64.dmg"
   name "CloutDock"
