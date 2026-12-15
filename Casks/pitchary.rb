@@ -1,6 +1,6 @@
 cask "pitchary" do
-  version "1.3.0"
-  sha256 "b79e3d10d8945e6035944d877f822c6021de73d0586e62d0a8bc71ed6cd46b65"
+  version "1.4.0"
+  sha256 "3a70797159d654a3f42ae459165bffcd898b2b303284883220e336ffa6eb6d8c"
 
   url "https://github.com/oliverjessner/pitchary/releases/download/v#{version}/Pitchary_#{version}_aarch64.dmg"
   name "Pitchary"
