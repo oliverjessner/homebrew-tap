@@ -1,6 +1,6 @@
 cask "pinefetch" do
-  version "3.3.0"
-  sha256 "0766714440b5b69ecc18abe34945513663ef024ad2b57cb5f276b2a884ec5b64"
+  version "3.4.0"
+  sha256 "5295e4862b725149dfa34cb229a3de4c5429ebfb7b99d59cc18f4927ae230ca1"
 
   url "https://github.com/oliverjessner/PineFetch/releases/download/v#{version}/PineFetch_#{version}_aarch64_adhoc.dmg",
       verified: "github.com/oliverjessner/PineFetch/"
