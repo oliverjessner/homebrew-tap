@@ -1,6 +1,6 @@
 cask "no-bullshit-rss" do
-  version "2.3.2"
-  sha256 "1e2c165cd4343ad526ab7ff01007857e2b6095bdf17e2abcf85eb423045a0d01"
+  version "4.0.0"
+  sha256 "f1613292702a89d7b340fdae1a10f32921c92ba4d50a50948d5b554ac0ffa5ef"
 
   url "https://github.com/oliverjessner/NO-BULLSHIT-RSS/releases/download/v#{version}/NO.BULLSHIT.RSS-#{version}-arm64.dmg"
   name "NO BULLSHIT RSS"
