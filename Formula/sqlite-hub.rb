@@ -1,8 +1,8 @@
 class SqliteHub < Formula
   desc "SQLite-only local management app backend and SPA shell"
   homepage "https://github.com/oliverjessner/sqlite-hub"
-  url "https://github.com/oliverjessner/sqlite-hub/archive/refs/tags/v3.0.0.tar.gz"
-  sha256 "8d02edf813dbe7041ed332f550994c639012b7d23b89099d734d54a26cb14b83"
+  url "https://github.com/oliverjessner/sqlite-hub/archive/refs/tags/v4.0.0.tar.gz"
+  sha256 "70788429b030958ae835d45e35fbb58c79aff9f75102666003dd9d78d0419d1f"
 
   depends_on "node"
   depends_on "python" => :build
