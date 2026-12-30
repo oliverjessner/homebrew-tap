@@ -1,6 +1,6 @@
 cask "bulkpixel" do
-  version "4.0.0"
-  sha256 "1e6e81383dae331bbf8527798853ccf1e4062254a9e1cec7e09983a73e0eb4c5"
+  version "4.0.1"
+  sha256 "b9cbf1ac8f2d4693d84b8154b7e155b0473e2d9ad7a803c4385173119b9dd495"
 
   url "https://github.com/oliverjessner/BulkPixel/releases/download/v#{version}/BulkPixel_#{version}_aarch64_adhoc.dmg"
   name "BulkPixel"
